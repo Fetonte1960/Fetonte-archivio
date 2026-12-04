@@ -1,0 +1,19 @@
+name: Aggiorna archivio Fetonte
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/archive.yml'
+  schedule:
+    - cron: '17 4 * * 1'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  archive:
+    uses: Fetonte1960/Fetonte/.github/workflows/publish-archive.yml@main
+    with:
+      source_ref: main
+      archive_url: https://fetonte1960.github.io/Fetonte-archivio
