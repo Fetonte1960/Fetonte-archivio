@@ -16,7 +16,7 @@ jobs:
     uses: Fetonte1960/Fetonte/.github/workflows/publish-archive.yml@main
     with:
       # Use the canonical source; this revision comment also requests an immediate rebuild.
-      # Latest layout update: f3b9acee5f35748c29d4aef3affcc50de6d4d2e9
+      # Latest layout update: 595593be729c9fb45a34beba8c31caa3e9f50bc9
       # Latest editorial update: 342f92a2a70abb52b90887085711e30c5360b7bb
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
