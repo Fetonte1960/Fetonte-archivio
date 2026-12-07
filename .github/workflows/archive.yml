@@ -17,6 +17,6 @@ jobs:
     with:
       # Use the canonical source; this revision comment also requests an immediate rebuild.
       # Latest layout update: 414d17a18c17d252fd83832038b7bed2e15d1016
-      # Latest editorial update: 49f605879b0168161151a131ba3341936fddccf9
+      # Latest editorial update: 8d926c58a865802a0de98b61f9375d7cc4143f5d
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
