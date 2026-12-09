@@ -34,5 +34,6 @@ jobs:
       # Ziusudra video layout: 285ae0a8fe22bdc0bc15adbf6287fa51c0c24f3e.
       # Ziusudra opening screen and dating: 446ccc735e4f0304bb9ba913b4abacbf4ebe32a6.
       # Keep Kolbrin out of the opening screen: 4982ee084336537b25bdc07b58134843df4856f4.
+      # Kish chronological comparison: 9c2a9f3f1704cfb19c623b5288bd353918701ddf.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
