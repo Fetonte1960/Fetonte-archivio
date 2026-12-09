@@ -9,6 +9,7 @@ on:
     - cron: '17 4 * * 1'
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 jobs:
@@ -19,6 +20,6 @@ jobs:
       # Latest layout update: 595593be729c9fb45a34beba8c31caa3e9f50bc9
       # Latest editorial update: 7a51147b734b485fcd0b1cc7b0b0f3eeaddf154f
       # Fresh deployment for Deucalione after duplicate artifacts in run 34.
-      # Rebuild for the sulfate chart (86cbf8c42c85211cabbfea5f24e8a7e0ce90c6fb); fresh run after artifact metadata error.
+      # Sulfate chart source update: 86cbf8c42c85211cabbfea5f24e8a7e0ce90c6fb.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
