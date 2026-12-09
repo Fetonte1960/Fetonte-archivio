@@ -44,5 +44,6 @@ jobs:
       # Match Kolbrin heading to opening: 832876c4922891597014dd00d9dde76d47cfb3d9.
       # Kolbrin header on the stars screen: 93379d11752f0291013310defdf04a0168ff4382.
       # Flood and protagonist slides: 217f68d41d4c392f5bc15005b10c51b819c5151e.
+      # Sixth screen with Sisuda's ark: 1372880c7a967acef3bc204591dd08ff2bbe7c75.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
