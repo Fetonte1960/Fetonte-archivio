@@ -38,5 +38,6 @@ jobs:
       # Ziusudra opening cards: 2e2273f94d62ef69a1edc282b01d04d9f7fabfa4.
       # Oversized Royal List lead: 21d584c69ea12375dedeee9ef7d19bafc6d9f87b.
       # Shuruppak and Kish occupation ranges: 7bdc5b80968fa591d1fa2737a05a82faa59aad37.
+      # Early Dynastic urban peaks: 1cf2737b66c81f14dfe3e7baff7e95d3b058d5bb.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
