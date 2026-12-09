@@ -36,5 +36,6 @@ jobs:
       # Keep Kolbrin out of the opening screen: 4982ee084336537b25bdc07b58134843df4856f4.
       # Kish chronological comparison: 9c2a9f3f1704cfb19c623b5288bd353918701ddf.
       # Ziusudra opening cards: 2e2273f94d62ef69a1edc282b01d04d9f7fabfa4.
+      # Oversized Royal List lead: 21d584c69ea12375dedeee9ef7d19bafc6d9f87b.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
