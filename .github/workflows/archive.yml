@@ -42,5 +42,6 @@ jobs:
       # Compact Ziusudra masthead: 96696b83a5c93ffd56d9e147165d051417d79247.
       # Prominent Kolbrin title on slide two: cbb891cf623fbd3b5d010a8733fba2b0ac70bae4.
       # Match Kolbrin heading to opening: 832876c4922891597014dd00d9dde76d47cfb3d9.
+      # Kolbrin header on the stars screen: 93379d11752f0291013310defdf04a0168ff4382.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
