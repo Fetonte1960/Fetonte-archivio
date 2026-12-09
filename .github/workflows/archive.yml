@@ -52,5 +52,6 @@ jobs:
       # Sisuda warning before the Destroyer: 0c2a97b38ab3e65dbd903d88696f17bfaa172b30.
       # WikiFetonte Earth-axis article and stars-slide link: d8526e08ba44298714253e249c0e36bbecd61033.
       # Earth-axis video navigation: be60535ce1c376edbcb8aa7875f9a6c0992474d8.
+      # Complete video survey with grouped Homer and Americas: e5628cdfb0dd8d3289ea1de477b487b97bff34eb.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
