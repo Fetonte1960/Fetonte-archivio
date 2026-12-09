@@ -48,5 +48,6 @@ jobs:
       # Consistent Kolbrin titles on slides 2–6: 8caf7ad03e86f7ecaa12def53fe787a87a0da3bc.
       # Sisuda named in the Kolbrin passage: bc010d0b62eeffff4dc36096cb4cbc837b978f1b.
       # Sisuda full-width passage: 4ccd12e674237756c150fee9873e90b5492786cc.
+      # Sisuda warning before the waters: ff5c5684993c46052985046e9ae9f64a830aa679.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
