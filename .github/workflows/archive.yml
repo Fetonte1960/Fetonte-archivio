@@ -49,5 +49,6 @@ jobs:
       # Sisuda named in the Kolbrin passage: bc010d0b62eeffff4dc36096cb4cbc837b978f1b.
       # Sisuda full-width passage: 4ccd12e674237756c150fee9873e90b5492786cc.
       # Sisuda warning before the waters: ff5c5684993c46052985046e9ae9f64a830aa679.
+      # Sisuda warning before the Destroyer: 0c2a97b38ab3e65dbd903d88696f17bfaa172b30.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
