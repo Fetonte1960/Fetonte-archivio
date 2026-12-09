@@ -22,5 +22,6 @@ jobs:
       # Fresh deployment for Deucalione after duplicate artifacts in run 34.
       # Sulfate chart source update: 86cbf8c42c85211cabbfea5f24e8a7e0ce90c6fb.
       # Compact sulfate chart heading: 9b173015eee3520a896b6a1c1074ef2d517f511d.
+      # Larger sulfate chart: c470e220d29615a5458404fa44d81610babb35ed.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
