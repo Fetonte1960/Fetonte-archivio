@@ -29,5 +29,6 @@ jobs:
       # Sulfate peak dated 2913 BCE: 09bb3387913b23e580daa7e3f114246d5bf20662.
       # Event 0 and Shuruppak references: 72d09cc51fd6bcad833de597fa781cf1de584fa1.
       # WikiFetonte: Ziusudra and chart link b03c7480b4a15710f9c7c32cb167314b2a966671.
+      # Updated Shuruppak reference: 89c8390beb63042c2fb0272f101a1f599d5c9a1d.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
