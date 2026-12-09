@@ -26,5 +26,6 @@ jobs:
       # Project dates and sulfate comparison ranges: 9bacbee377948af2ab859f9169cd7e2372f89792.
       # Compact Maps banner with graph unchanged: 535c09205e935762d1c18b18c60580fc3fc0bc5f.
       # Aniakchak II chart label: d617d1ca27ac870d484bfd03e80a7aa1746fa4fd.
+      # Sulfate peak dated 2913 BCE: 09bb3387913b23e580daa7e3f114246d5bf20662.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
