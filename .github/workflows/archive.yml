@@ -40,5 +40,6 @@ jobs:
       # Shuruppak and Kish occupation ranges: 7bdc5b80968fa591d1fa2737a05a82faa59aad37.
       # Early Dynastic urban peaks: 1cf2737b66c81f14dfe3e7baff7e95d3b058d5bb.
       # Compact Ziusudra masthead: 96696b83a5c93ffd56d9e147165d051417d79247.
+      # Prominent Kolbrin title on slide two: cbb891cf623fbd3b5d010a8733fba2b0ac70bae4.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
