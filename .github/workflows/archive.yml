@@ -24,6 +24,6 @@ jobs:
       # Compact sulfate chart heading: 9b173015eee3520a896b6a1c1074ef2d517f511d.
       # Wider sulfate diagram: 2cc5b89b9a7b1add54ef21a16fbb6af36d398d19.
       # Project dates and sulfate comparison ranges: 9bacbee377948af2ab859f9169cd7e2372f89792.
-      # Reduced sulfate chart height: 8cdd13f2af6c4b38238fa56bb7fdf77748aa80e3.
+      # Compact Maps banner with graph unchanged: 535c09205e935762d1c18b18c60580fc3fc0bc5f.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
