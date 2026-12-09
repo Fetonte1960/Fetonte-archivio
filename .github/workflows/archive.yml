@@ -31,5 +31,6 @@ jobs:
       # WikiFetonte: Ziusudra and chart link b03c7480b4a15710f9c7c32cb167314b2a966671.
       # Updated Shuruppak reference: 89c8390beb63042c2fb0272f101a1f599d5c9a1d.
       # Kolbrin and Zi-ud-sura passages: 5107dffcf8683ce62da24adc3cf0f8e772535f48.
+      # Ziusudra video layout: 285ae0a8fe22bdc0bc15adbf6287fa51c0c24f3e.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
