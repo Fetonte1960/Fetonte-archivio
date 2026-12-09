@@ -25,5 +25,6 @@ jobs:
       # Wider sulfate diagram: 2cc5b89b9a7b1add54ef21a16fbb6af36d398d19.
       # Project dates and sulfate comparison ranges: 9bacbee377948af2ab859f9169cd7e2372f89792.
       # Compact Maps banner with graph unchanged: 535c09205e935762d1c18b18c60580fc3fc0bc5f.
+      # Aniakchak II chart label: d617d1ca27ac870d484bfd03e80a7aa1746fa4fd.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
