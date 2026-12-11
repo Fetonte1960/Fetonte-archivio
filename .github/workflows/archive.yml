@@ -73,5 +73,6 @@ jobs:
       # WikiFetonte: 3 Nefi 8,9–15 a vista 23449f6e5e7553ad63659c2b030cff77edbd0ab9.
       # WikiFetonte: riquadri secondari più leggibili in 3 Nefi 6ff3322ba40b6ae31978fb3ac14e27621a7b2d48.
       # WikiFetonte: ultimo ritocco ai caratteri di 3 Nefi 30c5db11aed386803ddf9ab7c039d5d7d3d27d4c.
+      # WikiFetonte: rassegna delle fratture ridotta a sei schermate b54c38a1e661552c547e1381c0efd479b6d4368d.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
