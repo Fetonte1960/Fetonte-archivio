@@ -61,5 +61,6 @@ jobs:
       # WikiFetonte: citazioni anche per tutti i confronti biblici 7cd0f4ebdfdc81bc56160ce2d327b9f6a4e404d2.
       # WikiFetonte: Ovidio come seconda schermata sulle fratture ef8b8e666c7408e2b63fb6ddfb6bc68b2a4512ec.
       # WikiFetonte: citazione dei Giorni bui sulla frattura 8dc6414af822e5b43fae0efee3cb77a425bbd0f0.
+      # WikiFetonte: citazioni Kolbrin riunite nella prima schermata 63bdd0f45791da4e7312584c7b1625a049089f13.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
