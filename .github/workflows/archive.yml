@@ -65,5 +65,6 @@ jobs:
       # WikiFetonte: rassegna dei passi di Ovidio sulle fratture 7623d7315b75e65c2eeb278a5c79f7ae43b7c82a.
       # WikiFetonte: terza schermata dedicata a Tifone fc93dd201abf7e78110e9dd189aee651f512a768.
       # WikiFetonte: maggiore spazio laterale nella voce sulle fratture fd8bd1aef873a4021a4fa8a18ed6e473eaa884d2.
+      # WikiFetonte: Il giorno del Signore ced43afd27eb2b867fd0d54eb6db1bbd48b1237f.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
