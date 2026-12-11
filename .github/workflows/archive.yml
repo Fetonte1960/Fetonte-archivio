@@ -57,5 +57,6 @@ jobs:
       # Italian source quotations on the Earth-axis slides: 878d8ceb18defd4f708d1538231b26ee36278054.
       # WikiFetonte: riquadro sintomi del Distruttore e nuova voce fratture 64c8779466fe2040efe32b9555853acb827bdec0.
       # WikiFetonte: maggiore leggibilità del riquadro sintomi c9dc1695c983f59391c2ebd825344e8ab7bab4d7.
+      # WikiFetonte: rassegna video su fratture ed emissioni 41da441259c4d7848450ca951b30116a7c9cf096.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
