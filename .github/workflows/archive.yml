@@ -58,5 +58,6 @@ jobs:
       # WikiFetonte: riquadro sintomi del Distruttore e nuova voce fratture 64c8779466fe2040efe32b9555853acb827bdec0.
       # WikiFetonte: maggiore leggibilità del riquadro sintomi c9dc1695c983f59391c2ebd825344e8ab7bab4d7.
       # WikiFetonte: rassegna video su fratture ed emissioni 41da441259c4d7848450ca951b30116a7c9cf096.
+      # WikiFetonte: citazioni anche per tutti i confronti biblici 7cd0f4ebdfdc81bc56160ce2d327b9f6a4e404d2.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
