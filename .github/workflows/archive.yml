@@ -17,6 +17,7 @@ jobs:
     uses: Fetonte1960/Fetonte/.github/workflows/publish-archive.yml@main
     with:
       # Use the canonical source; this revision comment also requests an immediate rebuild.
+      # Deucalione: ritorno a Celso dalle sette vacche magre (751fd5f336ee33b0d94c803f556846be9c42ba5c).
       # Latest layout update: 595593be729c9fb45a34beba8c31caa3e9f50bc9
       # Latest editorial update: 7a51147b734b485fcd0b1cc7b0b0f3eeaddf154f
       # Fresh deployment for Deucalione after duplicate artifacts in run 34.
