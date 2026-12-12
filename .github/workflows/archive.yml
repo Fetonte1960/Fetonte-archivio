@@ -75,5 +75,6 @@ jobs:
       # WikiFetonte: riquadri secondari più leggibili in 3 Nefi 6ff3322ba40b6ae31978fb3ac14e27621a7b2d48.
       # WikiFetonte: ultimo ritocco ai caratteri di 3 Nefi 30c5db11aed386803ddf9ab7c039d5d7d3d27d4c.
       # WikiFetonte: rassegna delle fratture ridotta a sei schermate b54c38a1e661552c547e1381c0efd479b6d4368d.
+      # WikiFetonte: nuova voce sui tre giorni di buio (4231d9f9b82fa2b212014a7bb885001892291c82).
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
