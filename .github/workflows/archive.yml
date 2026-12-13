@@ -97,6 +97,6 @@ jobs:
       # Titolo Amos nella testata: 0ac974a25ac99ce13092549ba5ffcca97a89b32b.
       # Amos: la terra trema (981f90b8fd80d19e4ece83d4156b2403e6d12753).
       # Amos compatto e frecce fuori dall’area di lettura: aa126098e46219bfee8e2e9b5bfbd157ae40b943.
-      # Amos geography build ac960d9
+      # Amos geography build 371f7cc
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
