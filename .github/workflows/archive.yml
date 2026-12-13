@@ -98,5 +98,6 @@ jobs:
       # Amos: la terra trema (981f90b8fd80d19e4ece83d4156b2403e6d12753).
       # Amos compatto e frecce fuori dall’area di lettura: aa126098e46219bfee8e2e9b5bfbd157ae40b943.
       # Amos geography build b4be2aa
+      # Evento 6: Fine dei Giudici (7569ca5)
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
