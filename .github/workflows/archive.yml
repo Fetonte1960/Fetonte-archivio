@@ -78,5 +78,6 @@ jobs:
       # WikiFetonte: nuova voce sui tre giorni di buio (4231d9f9b82fa2b212014a7bb885001892291c82).
       # Grafico fino al 600 a.C., nuovi segnali ed Evento 5: ecb9848a0dc76ec71e7cbd399e85262f6478c8d8.
       # Curva archeomagnetica del Levante collegata ai solfati: a52b344233109cdd9f0f30b67ae0fcfbcc72364e.
+      # Curva verde sovrapposta ai solfati: 2fa4efcc430f350dbf28af8d54f59cd49e68d05a.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
