@@ -87,5 +87,6 @@ jobs:
       # Evento 5: fascia 740–723 e centro intorno al 732 (e8278568eb9aa6a6ff51905d15d5676f0beeed7f).
       # Terremoto ai tempi di Uzzia: f7ed135bad6124c85e538f9d274cf67b376e624e.
       # Serie climatica di Kuna Ba sul grafico: 90ccf9182b623d3857bbfd79cbdb4e483ef3848e.
+      # Curva Kuna Ba sovrapposta in basso: dc8d5d3557cef30cb035d0c024cc5297e81d2b50.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
