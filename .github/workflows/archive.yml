@@ -84,5 +84,6 @@ jobs:
       # Giosia in apertura di Apocalittici Cardine: 95702bfb339b076c7c75af72a9807a9f450821b4.
       # Confronto evidenziato 740 e 723 a.C.: d00fc103ad6f61a2908041a3ffbe5ef8db1ae447.
       # Evento 5: marcatore sul 723 (7ca26b46a428fab8efe124061a17646b9f272c3a).
+      # Evento 5: fascia 740–723 e centro intorno al 732 (e8278568eb9aa6a6ff51905d15d5676f0beeed7f).
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
