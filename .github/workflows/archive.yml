@@ -90,5 +90,6 @@ jobs:
       # Curva Kuna Ba sovrapposta in basso: dc8d5d3557cef30cb035d0c024cc5297e81d2b50.
       # In evidenza la salita di Kuna Ba: 84dcc9c3652112b1c4e13e73b7f8ab0b5520134c.
       # Kuna Ba 1100–550 a.C.: 09fb131ef2030823ebb57f54475a08fd25f0752e.
+      # Zoom dell’Evento 5 in apertura: 786676b72c4541696f759fabaf84a3ed0d56e3fd.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
