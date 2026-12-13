@@ -79,5 +79,6 @@ jobs:
       # Grafico fino al 600 a.C., nuovi segnali ed Evento 5: ecb9848a0dc76ec71e7cbd399e85262f6478c8d8.
       # Curva archeomagnetica del Levante collegata ai solfati: a52b344233109cdd9f0f30b67ae0fcfbcc72364e.
       # Curva verde sovrapposta ai solfati: 2fa4efcc430f350dbf28af8d54f59cd49e68d05a.
+      # Evento 5: Apocalittici Cardine (16fd2d2bc77da17f9713b5a5d9123eed3ec723e3).
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
