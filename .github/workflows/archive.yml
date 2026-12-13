@@ -94,5 +94,6 @@ jobs:
       # Numero 5 non cliccabile nello zoom: a080517e46b23a677ed17bd9819cf80e221593dc.
       # Amos subito dopo il grafico: e76bb674238c5c64bff861357b661ff6ff1fae52.
       # Amos e zoom senza auto-link: ee244d1a27fb646b340048670bbfb89637476811.
+      # Titolo Amos nella testata: 0ac974a25ac99ce13092549ba5ffcca97a89b32b.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
