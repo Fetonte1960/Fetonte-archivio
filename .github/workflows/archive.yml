@@ -92,5 +92,6 @@ jobs:
       # Kuna Ba 1100–550 a.C.: 09fb131ef2030823ebb57f54475a08fd25f0752e.
       # Zoom dell’Evento 5 in apertura: 786676b72c4541696f759fabaf84a3ed0d56e3fd.
       # Numero 5 non cliccabile nello zoom: a080517e46b23a677ed17bd9819cf80e221593dc.
+      # Amos subito dopo il grafico: e76bb674238c5c64bff861357b661ff6ff1fae52.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
