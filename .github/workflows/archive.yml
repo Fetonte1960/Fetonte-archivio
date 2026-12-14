@@ -132,5 +132,6 @@ jobs:
       # Evento 5 sul picco di solfato c1bda4a83ff5ec28081a55ee70fc2f29818ae7bc.
       # Indicatore di incertezza cronologica media Kuna Ba 6f1dfc896f9de1e74553fd19b975825133845891.
       # Tacca di Kuna Ba all’inizio della risalita d9393097cc8ea3a1a246592707e05b9726a6e2d8.
+      # WikiFetonte Crisi assira 926b9cec578a6d969a04e060bebc9bc160074d66 e link dai due grafici.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
