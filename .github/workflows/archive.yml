@@ -120,5 +120,6 @@ jobs:
       # Uzzia: prima e dopo il crollo 62d4972f9237ee3b8c7a7da0efccd7fea72d2b2f.
       # Uzzia: rimuove l’Edificio 100 6f22743c1987b76fbb645f5bae34d76dcd811b4e.
       # Uzzia: finestra favorita e vincoli dei pavimenti 8123e3362b28a9dbd7adf21cebec157701142680.
+      # Uzzia: finestra di lavoro del crollo a0dc8145c6cc47f82f5372cd7911f37dab3e51bb.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
