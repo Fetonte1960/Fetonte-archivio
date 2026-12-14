@@ -108,5 +108,6 @@ jobs:
       # Racconto di Acaz leggibile su telefono: 24c8e9236e82c9b98606b70d79808afe9e33206e.
       # Siracide 46,4 nella schermata di Giosuè: e189fefdc72fa3f939cd63bfb34551e260cabe78.
       # Voce asse terrestre senza schermata eclissi: 8055a95f4b7164bb0eacfe61efe12ae4a223d770.
+      # Schermata Americhe senza il caso di oscuramento: 5481ac40071bd955a866b3a111f5bbdd3e2e32cd.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
