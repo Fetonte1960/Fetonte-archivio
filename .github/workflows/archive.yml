@@ -107,5 +107,6 @@ jobs:
       # Voce asse terrestre: da Acaz a Sisuda (d68c37b8d75f45a9d3c17f8d420e8e323e924ecc).
       # Racconto di Acaz leggibile su telefono: 24c8e9236e82c9b98606b70d79808afe9e33206e.
       # Siracide 46,4 nella schermata di Giosuè: e189fefdc72fa3f939cd63bfb34551e260cabe78.
+      # Voce asse terrestre senza schermata eclissi: 8055a95f4b7164bb0eacfe61efe12ae4a223d770.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
