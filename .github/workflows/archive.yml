@@ -110,5 +110,6 @@ jobs:
       # Voce asse terrestre senza schermata eclissi: 8055a95f4b7164bb0eacfe61efe12ae4a223d770.
       # Schermata Americhe senza il caso di oscuramento: 5481ac40071bd955a866b3a111f5bbdd3e2e32cd.
       # Voce asse terrestre, chiusura ai confronti: c8ed9610e4c2f861573a8bc8c09560ec9068fb1f.
+      # Finestra tratteggiata del terremoto di Uzzia nei grafici: d3bbf3020200bbe9ff9b866b68808b5457f8044f.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
