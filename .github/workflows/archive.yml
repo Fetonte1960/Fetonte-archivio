@@ -100,5 +100,6 @@ jobs:
       # Amos geography build b4be2aa
       # Evento 6: Fine dei Giudici (7569ca5)
       # Grafico comparato in apertura Evento 6 (2f2f9f4)
+      # Miracolo del Sole in entrambi i grafici: ce31999918239a12606796d75079c86029ac9030.
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
