@@ -135,5 +135,6 @@ jobs:
       # WikiFetonte Crisi assira 926b9cec578a6d969a04e060bebc9bc160074d66 e link dai due grafici.
       # Lettera di Akkullanu nel grafico Crisi assira 5142b049106c456eb52bc553a5e529f9ce368e21.
       # Collegamenti al picco del 572 nella Crisi assira 7d5093bc.
+      # Etichette definitive Crisi assira 649 e Post-assiro 572 (c31c127d).
       source_ref: main
       archive_url: https://fetonte1960.github.io/Fetonte-archivio
